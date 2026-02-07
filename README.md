@@ -1,2 +1,0 @@
-# calculator-
-compute numbers ( + - x ÷) 
